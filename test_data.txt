@@ -1,0 +1,43 @@
+Test Data Example 1 (Yield between 1 and 2 tons)
+Crop Name: Dry chillies
+Crop Year: 2018
+Season: Kharif     
+State: Karnataka
+Area: 157587.0
+Average Rainfall: 1419.1
+Fertilizer Used: 25560611.4
+Pesticide Used: 55155.45
+Expected Prediction: ~1.16 tons
+
+Test Data Example 2 (Yield between 1 and 2 tons)
+Crop Name: Tobacco
+Crop Year: 2012
+Season: Whole Year 
+State: Chhattisgarh
+Area: 18.0
+Average Rainfall: 1366.8
+Fertilizer Used: 2714.4
+Pesticide Used: 5.58
+Expected Prediction: ~1.20 tons
+
+Test Data Example 3 (Yield > 2 tons)
+Crop Name: Potato
+Crop Year: 2010
+Season: Whole Year 
+State: Meghalaya
+Area: 17685.0
+Average Rainfall: 3119.7
+Fertilizer Used: 2937655.35
+Pesticide Used: 4244.4
+Expected Prediction: ~7.37 tons
+
+Test Data Example 4 (Yield > 2 tons)
+Crop Name: Turmeric
+Crop Year: 2008
+Season: Whole Year 
+State: Tamil Nadu
+Area: 29875.0
+Average Rainfall: 1201.9
+Fertilizer Used: 4273320.0
+Pesticide Used: 2688.75
+Expected Prediction: ~5.32 tons
